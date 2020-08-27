@@ -1,7 +1,7 @@
 # API Reference - TheWorld_CSharpize.api
 ## Registry
 ### 형식
-클래스(System.Object 상속)
+클래스([System.Object](https://docs.microsoft.com/ko-kr/dotnet/api/system.object?view=netcore-3.0) 상속)
 ### 설명
 게임 내 레지스트리(전역)를 관리합니다.
 ### 메소드
