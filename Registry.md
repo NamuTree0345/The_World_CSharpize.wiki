@@ -1,0 +1,11 @@
+# API Reference - TheWorld_CSharpize.api
+## Registry
+### 형식
+클래스(System.Object 상속)
+### 설명
+게임 내 레지스트리(전역)를 관리합니다.
+### 메소드
+Register([Registerable](Registerable) registerable)
+- Registerable 객체를 게임 레지스트리에 등록합니다
+GetRegistryLength
+- 게임 레지스트리에 Registerable 객체가 있는 수를 반환합니다.
