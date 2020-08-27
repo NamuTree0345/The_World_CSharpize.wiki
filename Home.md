@@ -1,1 +1,1 @@
-Welcome to the The_World_CSharpize wiki!
+첫 페이지는 다음 페이지를 참고해주세요
