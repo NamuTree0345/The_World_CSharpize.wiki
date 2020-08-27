@@ -1,4 +1,4 @@
-# API Reference - TheWorld_CSharpize.api
+# API Reference - TheWorld_CSharpize.api.Registry
 ## Registry
 ### 형식
 클래스([System.Object](https://docs.microsoft.com/ko-kr/dotnet/api/system.object?view=netcore-3.0) 상속)
